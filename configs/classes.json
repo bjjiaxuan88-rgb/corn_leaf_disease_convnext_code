@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Corn_Cercospora_leaf_spot",
+    "zh_name": "玉米灰斑病"
+  },
+  {
+    "id": "Corn_Common_rust",
+    "zh_name": "玉米普通锈病"
+  },
+  {
+    "id": "Corn_Northern_Leaf_Blight",
+    "zh_name": "玉米北方叶枯病"
+  },
+  {
+    "id": "Corn_healthy",
+    "zh_name": "玉米健康叶片"
+  }
+]

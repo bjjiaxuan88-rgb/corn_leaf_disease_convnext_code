@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+datasets/
+checkpoints/
+runs/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.log
